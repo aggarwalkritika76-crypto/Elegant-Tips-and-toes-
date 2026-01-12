@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Elegant Tips & Toes | Press On Nails</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Elegant Tips & Toes</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#cart">Cart (<span id="cart-count">0</span>)</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <h2>Luxury Press-On Nails</h2>
+  <p>Salon-perfect nails at home 💅</p>
+  <a href="#shop" class="btn">Shop Now</a>
+</section>
+
+<!-- SHOP -->
+<section id="shop">
+  <h2>Our Collection</h2>
+
+  <div class="products">
+    <div class="product">
+      <img src="https://via.placeholder.com/250" alt="Nude Nails">
+      <h3>Nude Elegance</h3>
+      <p>₹699</p>
+      <button onclick="addToCart('Nude Elegance', 699)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://via.placeholder.com/250" alt="Red Nails">
+      <h3>Red Glam</h3>
+      <p>₹799</p>
+      <button onclick="addToCart('Red Glam', 799)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://via.placeholder.com/250" alt="Bridal Nails">
+      <h3>Bridal Bliss</h3>
+      <p>₹999</p>
+      <button onclick="addToCart('Bridal Bliss', 999)">Add to Cart</button>
+    </div>
+  </div>
+</section>
+
+<!-- CART -->
+<section id="cart">
+  <h2>Your Cart</h2>
+  <ul id="cart-items"></ul>
+  <p><strong>Total: ₹<span id="total">0</span></strong></p>
+  <button class="btn" onclick="orderWhatsApp()">Order on WhatsApp</button>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>📱 WhatsApp: +91XXXXXXXXXX</p>
+  <p>📸 Instagram: @eleganttipsandtoes</p>
+</section>
+
+<footer>
+  <p>© 2026 Elegant Tips & Toes. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
